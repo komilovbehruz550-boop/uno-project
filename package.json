@@ -18,12 +18,12 @@
     "nestjs-telegraf": "^2.9.0",
     "telegraf": "^4.16.3",
     "reflect-metadata": "^0.2.2",
-    "rxjs": "^7.8.1"
+    "rxjs": "^7.8.1",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
   },
   "devDependencies": {
-    "@types/node": "^20.14.0",
     "nodemon": "^3.1.4",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.5.4"
+    "ts-node": "^10.9.2"
   }
 }
