@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": ["src/game/test-game.ts", "node_modules", "dist"]
+}
